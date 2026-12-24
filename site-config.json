@@ -1,0 +1,30 @@
+{
+  "site": {
+    "owner": {
+      "name": "JA Hamim",
+      "title": "Jr. Cybersecurity Engineer",
+      "bio": "JA Hamim is a junior cybersecurity engineer working in penetration testing and VAPT (vulnerability assessment and penetration testing), with a focus on API security and AI-assisted security monitoring with SIEM.\n\nHamim created and maintains CPENT Lab: a free, structured preparation platform for CPENT and LPT (Master) that brings together a day-by-day learning plan, verified hands-on labs and practical tool references for authorized security testing.",
+      "avatarUrl": "",
+      "location": "",
+      "interests": [],
+      "focusAreas": ["Penetration Testing", "VAPT", "API Security", "AI SIEM"],
+      "website": "",
+      "links": [],
+      "social": {
+        "facebook": "",
+        "linkedin": "https://www.linkedin.com/in/hamim-cybersec/",
+        "x": "",
+        "email": "hamim.cybersec@gmail.com"
+      }
+    },
+    "copyright": {
+      "holder": "Hamim",
+      "statement": "All rights reserved.",
+      "tagline": "Built for Cybersecurity Learning & Research.",
+      "website": "https://www.linkedin.com/in/hamim-cybersec/"
+    },
+    "platform": { "registrationOpen": true },
+    "updatedAt": "2026-12-24T00:00:00.000Z"
+  },
+  "content": null
+}

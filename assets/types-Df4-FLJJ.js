@@ -1,0 +1,1 @@
+var e={not_started:`Not started`,saved:`Saved for later`,in_progress:`In progress`,completed:`Completed`};export{e as t};

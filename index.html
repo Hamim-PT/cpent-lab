@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="CPENT Lab: free CPENT and LPT (Master) preparation with verified labs and resources." />
+    <meta name="theme-color" content="#191d24" />
+    <title>CPENT Lab</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script src="./theme-init.js"></script>
+    <script type="module" crossorigin src="./assets/index-CpVLx4C4.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DFb5u1OF.css">
+  </head>
+  <body>
+    <!-- Landing page: plain HTML + one small script. The app bundle loads only after "Enter the lab". -->
+    <div id="landing" class="landing" hidden>
+      <canvas id="landing-net" class="landing-net" aria-hidden="true"></canvas>
+      <div class="landing-glow" aria-hidden="true"></div>
+      <div class="landing-grid" aria-hidden="true"><div class="landing-floor"></div></div>
+      <header class="landing-nav">
+        <a class="landing-logo" href="#/" aria-label="CPENT Lab home">
+          <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#4b5bd6"/><path d="M8 21.5l5.5-11 4 7.5 2-3.5 4.5 7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          <span>CPENT<b>Lab</b></span>
+        </a>
+        <nav class="landing-links" aria-label="Account">
+          <a href="#/login">Sign in</a>
+          <a class="landing-pill" href="#/register">Create free account</a>
+        </nav>
+      </header>
+      <main class="landing-inner">
+        <section class="landing-copy">
+          <p class="landing-eyebrow"><span class="dot" aria-hidden="true"></span>Free CPENT &amp; LPT (Master) preparation</p>
+          <h1 class="landing-title">Recon. Exploit. Pivot.<br /><span class="grad">Report.</span></h1>
+          <p class="landing-lead">A structured 91-day plan that starts on <em>your</em> Day 1, verified hands-on labs, tool references with real commands, and progress that stays private to your account.</p>
+          <div class="landing-actions">
+            <a class="landing-cta" href="#/login">ENTER THE LAB<span aria-hidden="true">→</span></a>
+            <a class="landing-ghost" href="#/register">Register free</a>
+          </div>
+          <dl class="landing-stats">
+            <div><dt>91</dt><dd>day plan</dd></div>
+            <div><dt>16</dt><dd>topics in sequence</dd></div>
+            <div><dt>545</dt><dd>verified resources</dd></div>
+            <div><dt>23</dt><dd>tool references</dd></div>
+          </dl>
+        </section>
+        <section class="landing-stage" aria-hidden="true">
+          <div class="term">
+            <div class="term-bar"><i></i><i></i><i></i><span>engagement.log</span></div>
+            <pre class="term-body"><span class="l l1"><b>$</b> scope --authorized lab-range</span><span class="l l2"><b>[1]</b> recon       <em>hosts, services, attack surface</em></span><span class="l l3"><b>[2]</b> exploit     <em>foothold on in-scope targets</em></span><span class="l l4"><b>[3]</b> escalate    <em>linux · windows · active directory</em></span><span class="l l5"><b>[4]</b> pivot       <em>reach the hidden segment</em></span><span class="l l6"><b>[5]</b> report      <em>evidence, risk, remediation</em></span><span class="l l7"><b>$</b> <span class="caret"></span></span></pre>
+          </div>
+          <div class="chip-float c1">Day 1 → Day 91</div>
+          <div class="chip-float c2">nmap -sC -sV</div>
+          <div class="chip-float c3">ligolo-ng tunnel</div>
+        </section>
+      </main>
+      <ul class="landing-features">
+        <li><b>Your own calendar</b><span>The plan counts from the day you register.</span></li>
+        <li><b>Verified labs</b><span>Official links, clear free/paid labels.</span></li>
+        <li><b>Tool cards</b><span>Install steps, commands, official docs.</span></li>
+        <li><b>Private progress</b><span>Each account tracks its own work.</span></li>
+      </ul>
+      <p class="landing-foot">Use only authorized practice environments and systems you have written permission to test.</p>
+    </div>
+    <div id="root"></div>
+  </body>
+</html>

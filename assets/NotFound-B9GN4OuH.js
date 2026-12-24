@@ -1,0 +1,1 @@
+import{G as e}from"./main-BBjiIFQy.js";var t=e();function n(){return t.jsxs(`div`,{className:`empty`,style:{marginTop:40},children:[t.jsx(`h3`,{children:`Page not found`}),t.jsx(`p`,{children:t.jsx(`a`,{href:`#/app`,children:`Back to the dashboard`})})]})}export{n as default};

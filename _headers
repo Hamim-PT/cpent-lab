@@ -1,0 +1,14 @@
+# Cloudflare Pages / Netlify security headers.
+# connect-src: 'self' plus Supabase (https://*.supabase.co, wss for realtime) for accounts and progress.
+# If you use a custom Supabase domain or enable a news provider (src/config/news.ts), add its origin here.
+# img-src allows https: so the owner's avatar can be an https:// image URL.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'
+  X-Robots-Tag: noindex, nofollow
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
